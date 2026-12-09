@@ -1,1 +1,2 @@
 Premiére ligne de mon projet
+Deuxiéme ligne : ajout des fonctionnalités de base
